@@ -1,0 +1,37 @@
+img {
+    width: auto;
+    height: 400px;
+}
+
+.pic {
+    text-align: center;
+    margin: 50px;
+}
+
+h3 {
+    text-align: center;
+}
+
+.fill {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 50px;
+    gap: 25px;    /*spacing between boxes*/
+}
+
+.buttons{
+    text-align: center;
+    margin-top: 25px;
+    border-radius: 50px;
+    gap: 25px;    /*spacing between boxes*/
+}
+
+.buttons a{
+    text-decoration: none;
+    background-color: lightgray;
+    color: blue;
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin: 10px;
+}

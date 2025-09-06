@@ -1,0 +1,26 @@
+.buttons {
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 50px;
+    background-color: gray;
+    
+}
+
+.buttons a{
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+
+h2{
+    text-align: center;
+}
+
+.pic{
+    text-align: center;
+}
+    

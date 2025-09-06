@@ -1,0 +1,27 @@
+.buttons {
+    margin-top: 75px;
+    text-align: center;
+    padding: 20px;
+    background-color: gray;
+
+}
+
+.buttons a {
+    text-decoration: none;
+    color: white;
+    margin: 20px;
+    font-size: small;
+}
+
+h2{
+    text-align: center;
+}
+
+.pic{
+    text-align: center;
+}
+
+img{
+    width: auto;
+    height: 400px;
+}
